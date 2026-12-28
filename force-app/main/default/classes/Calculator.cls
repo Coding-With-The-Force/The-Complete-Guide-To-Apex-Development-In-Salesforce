@@ -1,22 +1,22 @@
 public with sharing class Calculator {
-    
-    public Double add(){
 
+    public Double add(Double x, Double y){
+        return x+y;
     }
 
-    public Double subtract(){
-
+    public Double subtract(Double x, Double y){
+        return x-y;
     }
 
-    public Double multiply(){
-
+    public Double multiply(Double x, Double y){
+        return x*y;
     }
 
-    public Double divide(){
-
+    public Double divide(Double x, Double y){
+        return x/y;
     }
 
-    public Double exponentPower(){
-        
+    public Double exponentialPower(Double x, Double y){
+        return Math.pow(x,y);
     }
 }
